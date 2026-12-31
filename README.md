@@ -1,5 +1,12 @@
 # OMRENAME v0.2.0 — by Hadi Prayitno
 Aplikasi desktop Windows x64 untuk mengganti nama file secara massal sesuai urutan. Pemrosesan lokal, tanpa upload ke internet.
+
+## Preview aplikasi
+
+![Preview OMRENAME v0.2.0 — simulasi proses rename](./omrename-preview.gif)
+
+**Unduh untuk Windows x64:** [OMRENAME v0.2.0](https://github.com/obo5/omrename-desktop/releases/latest)
+
  
 ## Jalankan preview HTML
 Buka PREVIEW_DESKTOP.html (Chrome/Edge) untuk mencoba simulasi. Ada 16 foto fiktif dan nama contoh. Preview browser tidak mengubah file asli. Tombol Buka folder hasil hanya berfungsi pada aplikasi desktop.
