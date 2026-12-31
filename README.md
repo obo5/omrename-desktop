@@ -1,4 +1,4 @@
-# OMRENAME v0.2.0 — by Hadi Prayitno
+# omrename v0.2.0 — by Hadi Prayitno
 Aplikasi desktop Windows x64 untuk mengganti nama file secara massal sesuai urutan. Pemrosesan lokal, tanpa upload ke internet.
 
 ## Preview aplikasi
