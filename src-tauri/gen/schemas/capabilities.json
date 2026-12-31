@@ -1,0 +1,1 @@
+{"main":{"identifier":"main","description":"File picker and local desktop window","local":true,"windows":["main"],"permissions":["core:default","dialog:allow-open"]}}

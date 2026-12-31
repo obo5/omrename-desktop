@@ -1,0 +1,11 @@
+{
+  "identifier": "main",
+  "description": "File picker and local desktop window",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "dialog:allow-open"
+  ]
+}
