@@ -5,7 +5,6 @@ Aplikasi desktop Windows x64 untuk mengganti nama file secara massal sesuai urut
 
 ![Preview OMRENAME v0.2.0 — simulasi proses rename](./omrename-preview.gif)
 
-**Unduh untuk Windows x64:** [OMRENAME v0.2.0](https://github.com/obo5/omrename-desktop/releases/latest)
 
  
 ## Jalankan preview HTML
